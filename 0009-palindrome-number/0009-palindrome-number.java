@@ -1,12 +1,17 @@
-
 class Solution {
     public boolean isPalindrome(int x) {
-        String s = String.valueOf(x);
+        if (x < 0 || (x % 10 == 0 && x != 0)) {
+            return false;
+        }
 
-        String rev = new StringBuilder(s)
-                        .reverse()
-                        .toString();
+        int reversedHalf = 0;
+        while (x > reversedHalf) {
+            reversedHalf = reversedHalf * 10 + x % 10;
+            x /= 10;
+        }
 
-        return s.equals(rev);
+        // Even digits: x == reversedHalf
+        // Odd digits: drop middle digit via reversedHalf / 10
+        return x == reversedHalf || x == reversedHalf / 10;
     }
 }
