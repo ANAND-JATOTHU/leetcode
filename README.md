@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/ANAND-JATOTHU/leetcode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/ANAND-JATOTHU/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/ANAND-JATOTHU/leetcode/tree/master/0342-power-of-four) |
+| [1952-three-divisors](https://github.com/ANAND-JATOTHU/leetcode/tree/master/1952-three-divisors) |
 | [2409-count-days-spent-together](https://github.com/ANAND-JATOTHU/leetcode/tree/master/2409-count-days-spent-together) |
 | [4050-minimum-days-to-score-exactly-n-points](https://github.com/ANAND-JATOTHU/leetcode/tree/master/4050-minimum-days-to-score-exactly-n-points) |
 ## String
@@ -338,4 +339,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/ANAND-JATOTHU/leetcode/tree/master/0014-longest-common-prefix) |
+## Enumeration
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/ANAND-JATOTHU/leetcode/tree/master/1952-three-divisors) |
+## Number Theory
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/ANAND-JATOTHU/leetcode/tree/master/1952-three-divisors) |
+## Prime Factorization
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/ANAND-JATOTHU/leetcode/tree/master/1952-three-divisors) |
+## Sieve Theory
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/ANAND-JATOTHU/leetcode/tree/master/1952-three-divisors) |
 <!---LeetCode Topics End-->
