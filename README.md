@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ANAND-JATOTHU/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/ANAND-JATOTHU/leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/ANAND-JATOTHU/leetcode/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/ANAND-JATOTHU/leetcode/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/ANAND-JATOTHU/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/ANAND-JATOTHU/leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/ANAND-JATOTHU/leetcode/tree/master/0219-contains-duplicate-ii) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/ANAND-JATOTHU/leetcode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/ANAND-JATOTHU/leetcode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/ANAND-JATOTHU/leetcode/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/ANAND-JATOTHU/leetcode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/ANAND-JATOTHU/leetcode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/ANAND-JATOTHU/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/ANAND-JATOTHU/leetcode/tree/master/0342-power-of-four) |
@@ -342,10 +344,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/ANAND-JATOTHU/leetcode/tree/master/0204-count-primes) |
 | [1952-three-divisors](https://github.com/ANAND-JATOTHU/leetcode/tree/master/1952-three-divisors) |
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/ANAND-JATOTHU/leetcode/tree/master/0204-count-primes) |
 | [1952-three-divisors](https://github.com/ANAND-JATOTHU/leetcode/tree/master/1952-three-divisors) |
 ## Prime Factorization
 |  |
@@ -354,5 +358,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sieve Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/ANAND-JATOTHU/leetcode/tree/master/0204-count-primes) |
 | [1952-three-divisors](https://github.com/ANAND-JATOTHU/leetcode/tree/master/1952-three-divisors) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/ANAND-JATOTHU/leetcode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/ANAND-JATOTHU/leetcode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
