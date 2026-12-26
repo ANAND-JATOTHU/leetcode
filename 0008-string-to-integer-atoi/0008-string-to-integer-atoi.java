@@ -1,17 +1,18 @@
 
 class Solution {
     public int myAtoi(String s) {
+
         int i = 0;
         int n = s.length();
-        int sign = 1;
-        long num = 0;
 
-        // Step 1: Skip leading spaces
+        // Step 1: Ignore leading whitespaces
         while (i < n && s.charAt(i) == ' ') {
             i++;
         }
 
-        // Step 2: Check sign
+        // Step 2: Check the sign
+        int sign = 1;
+
         if (i < n && (s.charAt(i) == '+' || s.charAt(i) == '-')) {
             if (s.charAt(i) == '-') {
                 sign = -1;
@@ -19,13 +20,16 @@ class Solution {
             i++;
         }
 
-        // Step 3: Convert digits
-        while (i < n && s.charAt(i) >= '0' && s.charAt(i) <= '9') {
+        // Step 3: Convert digits into integer
+        long num = 0;
+
+        while (i < n && Character.isDigit(s.charAt(i))) {
+
             int digit = s.charAt(i) - '0';
 
             num = num * 10 + digit;
 
-            // Step 4: Handle overflow
+            // Step 4: Handle integer overflow
             if (sign * num > Integer.MAX_VALUE) {
                 return Integer.MAX_VALUE;
             }
@@ -37,6 +41,6 @@ class Solution {
             i++;
         }
 
-        return (int)(sign * num);
+        return (int) (sign * num);
     }
 }
